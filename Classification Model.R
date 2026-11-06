@@ -12,7 +12,7 @@
 
 library(readxl)
 
-Housing <- read.csv("C:/Users/Johnnel/Desktop/TIP folder/2nd year 1st sem/business intellegence/W7/archive/Housing_v2.csv")
+Housing <- read.csv("archive/Housing_v2.csv")
 
 # 3. Check
 
