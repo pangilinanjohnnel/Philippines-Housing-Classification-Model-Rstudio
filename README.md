@@ -1,4 +1,4 @@
-# 🏢 Philippine Housing Price Category Classification
+# 🏢 Philippines Housing Price Category Classification
 
 Predicting whether a residential property in the Philippines falls into the **Affordable** or **Expensive** category based on structural and geographic characteristics.
 
